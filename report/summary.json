@@ -1,0 +1,224 @@
+[
+  {
+    "file": "dane1.txt",
+    "activation": "tanh",
+    "weight_init": "xavier_uniform",
+    "bias_init": "zeros",
+    "learning_rate": 0.02,
+    "l2_lambda": 1e-05,
+    "hidden_layers": [
+      48,
+      24
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      48,
+      24
+    ],
+    "n_parameters": 1297,
+    "final_train_mse": 0.021520375185117728,
+    "final_val_mse": 0.038576404757836386,
+    "final_train_r2": 0.9868385094084663,
+    "final_val_r2": 0.8758206920057767
+  },
+  {
+    "file": "dane2.txt",
+    "activation": "elu",
+    "weight_init": "lecun_normal",
+    "bias_init": "small_normal",
+    "learning_rate": 0.015,
+    "l2_lambda": 5e-05,
+    "hidden_layers": [
+      64,
+      32
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      64,
+      32
+    ],
+    "n_parameters": 2241,
+    "final_train_mse": 0.09262264269574529,
+    "final_val_mse": 0.11168949697643628,
+    "final_train_r2": 0.9993923195546682,
+    "final_val_r2": 0.9991524089248269
+  },
+  {
+    "file": "dane3.txt",
+    "activation": "leaky_relu",
+    "weight_init": "he_uniform",
+    "bias_init": "zeros",
+    "learning_rate": 0.02,
+    "l2_lambda": 0.0001,
+    "hidden_layers": [
+      56,
+      28
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      56,
+      28
+    ],
+    "n_parameters": 1737,
+    "final_train_mse": 0.007492326709774272,
+    "final_val_mse": 0.02055963593706523,
+    "final_train_r2": 0.9807520031949453,
+    "final_val_r2": 0.9546504180621813
+  },
+  {
+    "file": "dane4.txt",
+    "activation": "sigmoid",
+    "weight_init": "xavier_uniform",
+    "bias_init": "zeros",
+    "learning_rate": 0.03,
+    "l2_lambda": 5e-05,
+    "hidden_layers": [
+      72,
+      36
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      72,
+      36
+    ],
+    "n_parameters": 2809,
+    "final_train_mse": 0.02192959840758713,
+    "final_val_mse": 0.02180524627355556,
+    "final_train_r2": 0.9959611173294578,
+    "final_val_r2": 0.9961643242508316
+  },
+  {
+    "file": "dane5.txt",
+    "activation": "silu",
+    "weight_init": "lecun_normal",
+    "bias_init": "small_normal",
+    "learning_rate": 0.012,
+    "l2_lambda": 0.0002,
+    "hidden_layers": [
+      96,
+      48,
+      24
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      96,
+      48,
+      24
+    ],
+    "n_parameters": 6049,
+    "final_train_mse": 0.43537910744749747,
+    "final_val_mse": 0.5411345982707532,
+    "final_train_r2": 0.980248613068766,
+    "final_val_r2": 0.9816937071549707
+  },
+  {
+    "file": "dane6.txt",
+    "activation": "softplus",
+    "weight_init": "xavier_uniform",
+    "bias_init": "small_normal",
+    "learning_rate": 0.018,
+    "l2_lambda": 8e-05,
+    "hidden_layers": [
+      80,
+      40
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      80,
+      40
+    ],
+    "n_parameters": 3441,
+    "final_train_mse": 4.925859443964418,
+    "final_val_mse": 5.73275237546595,
+    "final_train_r2": 0.9590555419578428,
+    "final_val_r2": 0.952675670965097
+  },
+  {
+    "file": "dane7.txt",
+    "activation": "mish",
+    "weight_init": "lecun_normal",
+    "bias_init": "zeros",
+    "learning_rate": 0.02,
+    "l2_lambda": 1e-05,
+    "hidden_layers": [
+      64,
+      32
+    ],
+    "epochs_run": 1003,
+    "neurons_per_layer": [
+      64,
+      32
+    ],
+    "n_parameters": 2241,
+    "final_train_mse": 0.006648336424619223,
+    "final_val_mse": 0.025134558496186954,
+    "final_train_r2": 0.9691672840331352,
+    "final_val_r2": 0.8715873051793434
+  },
+  {
+    "file": "dane8.txt",
+    "activation": "relu",
+    "weight_init": "he_uniform",
+    "bias_init": "zeros",
+    "learning_rate": 0.018,
+    "l2_lambda": 1e-05,
+    "hidden_layers": [
+      56,
+      28
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      56,
+      28
+    ],
+    "n_parameters": 1737,
+    "final_train_mse": 0.005660386980706183,
+    "final_val_mse": 0.008555305135316014,
+    "final_train_r2": 0.9952356533889096,
+    "final_val_r2": 0.9919310926057578
+  },
+  {
+    "file": "dane9.txt",
+    "activation": "tanh",
+    "weight_init": "xavier_uniform",
+    "bias_init": "zeros",
+    "learning_rate": 0.022,
+    "l2_lambda": 2e-05,
+    "hidden_layers": [
+      48,
+      24
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      48,
+      24
+    ],
+    "n_parameters": 1297,
+    "final_train_mse": 0.004942799591645945,
+    "final_val_mse": 0.05315466168045961,
+    "final_train_r2": 0.9556553889868921,
+    "final_val_r2": 0.44163373617324087
+  },
+  {
+    "file": "dane10.txt",
+    "activation": "sigmoid",
+    "weight_init": "xavier_uniform",
+    "bias_init": "zeros",
+    "learning_rate": 0.025,
+    "l2_lambda": 5e-05,
+    "hidden_layers": [
+      64,
+      32
+    ],
+    "epochs_run": 1000,
+    "neurons_per_layer": [
+      64,
+      32
+    ],
+    "n_parameters": 2241,
+    "final_train_mse": 0.012830288149784205,
+    "final_val_mse": 0.014523488318087327,
+    "final_train_r2": 0.9969572354423307,
+    "final_val_r2": 0.9968126214914044
+  }
+]
